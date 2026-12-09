@@ -1,0 +1,13 @@
+[Unit]
+Description=Pengdol (펭돌) middle-click radial menu daemon
+After=graphical-session.target
+PartOf=graphical-session.target
+
+[Service]
+ExecStart=%h/.local/bin/pengdol-daemon
+Restart=on-failure
+RestartSec=2
+KillMode=process
+
+[Install]
+WantedBy=graphical-session.target

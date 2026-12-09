@@ -1,0 +1,3 @@
+# Permite a los usuarios del grupo `input` crear dispositivos virtuales uinput
+# para que pengdol intercepte el botón central del ratón sin permisos de root.
+KERNEL=="uinput", GROUP="input", MODE="0660", OPTIONS+="static_node=uinput"

@@ -64,4 +64,4 @@ systemctl --user enable --now pengdol.service
 
 ## Licencia
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
